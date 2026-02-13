@@ -29,7 +29,6 @@ export default function SoundVision() {
                     viewport={{ once: true }}
                     className="text-center mb-20"
                 >
-                    <span className="text-primary text-sm font-medium tracking-widest uppercase block mb-2">Eje 5</span>
                     <h2 className="text-4xl md:text-5xl font-light text-heading mb-4">Sound & Vision: El Pulso Creativo</h2>
                     <p className="text-xl text-gray-500 font-light italic">
                         "La disciplina de crear: rigor técnico y alma."

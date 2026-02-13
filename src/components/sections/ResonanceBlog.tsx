@@ -40,7 +40,6 @@ export default function ResonanceBlog() {
                         viewport={{ once: true }}
                         className="max-w-2xl"
                     >
-                        <span className="text-primary text-sm font-medium tracking-widest uppercase block mb-2">Eje 6</span>
                         <h2 className="text-4xl md:text-5xl font-light text-heading mb-4">Notas de Resonancia</h2>
                         <p className="text-xl text-gray-500 font-light italic mb-4">
                             "Thought Leadership"

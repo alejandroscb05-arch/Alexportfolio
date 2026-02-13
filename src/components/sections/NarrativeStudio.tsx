@@ -18,7 +18,6 @@ export default function NarrativeStudio() {
                     viewport={{ once: true }}
                     className="text-center mb-20"
                 >
-                    <span className="text-primary text-sm font-medium tracking-widest uppercase block mb-2">Eje 3</span>
                     <h2 className="text-4xl md:text-5xl font-light text-heading mb-4">The Narrative Studio</h2>
                     <p className="text-xl text-gray-500 font-light italic">
                         "Diseño, Comunicación y la Estética del Propósito"

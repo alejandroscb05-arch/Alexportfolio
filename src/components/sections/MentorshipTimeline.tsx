@@ -117,7 +117,6 @@ export default function MentorshipTimeline() {
                     transition={{ duration: 0.6 }}
                     className="text-center mb-24"
                 >
-                    <span className="text-primary text-sm font-medium tracking-widest uppercase block mb-2">Eje 1</span>
                     <h2 className="text-4xl md:text-5xl font-light text-heading mb-4">The Mentorship Journey</h2>
                     <p className="text-xl text-gray-500 italic font-light">"De la Intuición a la Arquitectura"</p>
                     <p className="mt-8 text-gray-600 max-w-3xl mx-auto leading-relaxed">
